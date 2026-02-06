@@ -10,7 +10,7 @@ pipeline{
         }
         stage('Run extract.py'){
             steps{
-                bat "python extract.py"
+                bat "C:\\Users\\S\\AppData\\Local\\Programs\\Python\\Python313\\python.exe extract.py"
             }
         }
     }
